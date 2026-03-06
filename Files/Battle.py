@@ -4,5 +4,8 @@ from rich.bar import Bar
 import Player
 import Enemy
 
-class Batalha:
+class Battle:
+    player = None
+    enemy = None
+    xp = None
     

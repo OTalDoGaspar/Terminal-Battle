@@ -1,5 +1,5 @@
 class Player:
-
+    xp = 0
     level = 0
     name = ""
     life = 0
@@ -13,7 +13,7 @@ class Player:
         self.habilities = self.habilities
         self.level = 1
         self.life = 10
-    
+        self.xp = 0
     @property
     def name(self):
         return self.name
@@ -34,3 +34,6 @@ class Player:
     @actualItem.setter
     def actualItem(self, item):
         self.actualItem = item
+
+    def attack(self, target, weapon):
+        pass
