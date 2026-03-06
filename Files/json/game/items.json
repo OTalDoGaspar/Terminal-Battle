@@ -1,0 +1,8 @@
+{
+    "Melee":{
+        "Bare hands": 1,
+        "Fnife": 3,
+        "Sword": 5,
+        "Axe": 8
+    }
+}
